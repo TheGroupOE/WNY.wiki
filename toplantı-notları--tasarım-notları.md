@@ -18,3 +18,11 @@
 * yükleniyor kaldkıyor 
 
 * seo sorunları h1 tagı 
+---------------------------------------------- resim notları ------------------------
+
+- slider üstündeki font biraz küçülecek ve yazı top left olacak ek olarak 
+- scroldaki animasyon kalkacak 
+- mobilde slider bozuk geliyor. masa üstündeki scroll durumu baya altda bozulmus geliyor. 
+- slider da tıklama yok 
+- 
+
