@@ -1,4 +1,4 @@
-*footer 
+*yeni footer 
 *iletisim sayfasi 
 *slider sprınları
 *to top 
@@ -18,11 +18,16 @@
 * yükleniyor kaldkıyor 
 
 * seo sorunları h1 tagı 
+
+* ana sayfadaki logo yüzde oranında büyüsün 
+
+
 ---------------------------------------------- resim notları ------------------------
 
 - slider üstündeki font biraz küçülecek ve yazı top left olacak ek olarak 
 - scroldaki animasyon kalkacak 
 - mobilde slider bozuk geliyor. masa üstündeki scroll durumu baya altda bozulmus geliyor. 
 - slider da tıklama yok 
+- insan kaynakları MFAQ : ....
+- mobildeki logu buyuk sagtıklandıgında  150x150 gibi , bir alan 
 - 
-
